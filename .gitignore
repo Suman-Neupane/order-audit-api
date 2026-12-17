@@ -1,0 +1,17 @@
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets & certificates
+.env
+*.pem
+
+# Terraform state & provider cache
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# OS files
+.DS_Store
